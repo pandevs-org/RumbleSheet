@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: mailto:security@pandevs.com
+    about: A way to see or change data you shouldn't. Please email us, don't open an issue.
+  - name: Something private (only the team sees it)
+    url: mailto:hello@pandevs.com
+    about: A problem that only shows with real data, or anything you'd rather not post publicly.

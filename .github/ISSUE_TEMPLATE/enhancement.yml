@@ -1,0 +1,36 @@
+name: Idea or enhancement
+description: Something missing, or something that could work better.
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us about the problem first. The best ideas start from what you were trying to do.
+        **This repository is public**, so leave out private details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What were you trying to do?
+      description: The task, and what got in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help?
+      description: How you'd like it to work. A sketch or a screenshot of something similar helps.
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How much does this matter to you?
+      options:
+        - "Nice to have"
+        - "Important: we work around it today"
+        - "Blocking: we can't use RumbleSheet for this without it"
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you manage today?
+      description: Any workaround you use.

@@ -1,0 +1,16 @@
+name: Question
+description: How do I…? Is this supposed to…?
+labels: ["question", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The docs at rumblesheet.com may already answer it. If not, ask away.
+        **This repository is public: anyone can read this issue.**
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you're trying to do, and what you've tried.
+    validations:
+      required: true

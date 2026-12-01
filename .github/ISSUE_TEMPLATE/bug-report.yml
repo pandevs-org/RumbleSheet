@@ -1,0 +1,100 @@
+name: Bug report
+description: Something doesn't work, shows the wrong value, or looks broken.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. **This repository is public: anyone can read this issue.**
+        Use made-up data, never your company's or customers' real data. Security problems go to
+        security@pandevs.com instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected to see instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      description: Starting from a fresh page, as exactly as you can.
+      placeholder: |
+        1. Open a new sheet
+        2. Type 5 in B2
+        3. Press Enter
+    validations:
+      required: true
+  - type: dropdown
+    id: data-affected
+    attributes:
+      label: Did a value come out wrong, or was data lost or changed?
+      description: We look at these first.
+      options:
+        - "No"
+        - "Yes: a wrong value"
+        - "Yes: data lost or changed"
+        - "Not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where was it?
+      options:
+        - Grid and editing
+        - Formulas
+        - Charts
+        - Pivot tables
+        - Excel or CSV files
+        - Ribbon, menus and panels
+        - Installing, configuration or the API
+        - The docs site
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Safari
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: browser-version
+    attributes:
+      label: Browser version and operating system
+      placeholder: "Chrome 131 on Windows 11"
+  - type: dropdown
+    id: input
+    attributes:
+      label: How were you using it?
+      multiple: true
+      options:
+        - Mouse
+        - Touch (phone or tablet)
+        - Keyboard only
+        - Screen reader
+  - type: input
+    id: build
+    attributes:
+      label: Which version?
+      description: The version in your package.json, for example 0.4.1.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or a recording
+      description: Drag files here. Check them for private data first.
+  - type: checkboxes
+    id: no-private-data
+    attributes:
+      label: Private data
+      options:
+        - label: This report has no real company or customer data in it.
+          required: true
