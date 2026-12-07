@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <b>A spreadsheet that disappears into your product in minutes.</b><br/>
+  <b>Embed a spreadsheet into your product in minutes.</b><br/>
   Formulas, charts, pivot tables and Excel files your users already know.
 </p>
 
